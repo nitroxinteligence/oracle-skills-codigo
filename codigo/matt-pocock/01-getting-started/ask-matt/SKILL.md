@@ -7,8 +7,6 @@ metadata:
   oracle_display_name: "Ask Matt"
 ---
 
-<!-- Modified for Oracle distribution: skill name adapted for host discovery; upstream notices retained. -->
-
 # Ask Matt
 
 You don't remember every skill, so ask.

@@ -1,13 +1,11 @@
 ---
-name: research
+name: research-codigo
 description: "Investigate a question against high-trust primary sources and capture the findings as a Markdown file in the repo. Use when the user wants a topic researched, docs or API facts gathered, or reading legwork delegated to a background agent."
 metadata:
   departamento: codigo
   especialista: matt-pocock
   oracle_display_name: "Research"
 ---
-
-<!-- Modified for Oracle distribution: skill name adapted for host discovery; upstream notices retained. -->
 
 Spin up a **background agent** to do the research, so you keep working while it reads.
 

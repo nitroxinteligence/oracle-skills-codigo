@@ -7,8 +7,6 @@ metadata:
   oracle_display_name: "Triage"
 ---
 
-<!-- Modified for Oracle distribution: skill name adapted for host discovery; upstream notices retained. -->
-
 # Triage
 
 Move issues on the project issue tracker through a small state machine of triage roles.

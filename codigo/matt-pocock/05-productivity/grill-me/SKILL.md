@@ -7,6 +7,4 @@ metadata:
   oracle_display_name: "Grill Me"
 ---
 
-<!-- Modified for Oracle distribution: skill name adapted for host discovery; upstream notices retained. -->
-
 Call the Skill tool with "grilling".

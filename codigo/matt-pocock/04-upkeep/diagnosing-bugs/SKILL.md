@@ -7,8 +7,6 @@ metadata:
   oracle_display_name: "Diagnosing Bugs"
 ---
 
-<!-- Modified for Oracle distribution: skill name adapted for host discovery; upstream notices retained. -->
-
 # Diagnosing Bugs
 
 A discipline for hard bugs. Skip phases only when explicitly justified.

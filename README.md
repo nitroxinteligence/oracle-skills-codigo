@@ -2,20 +2,15 @@
 
 Pacote público de skills do Oracle otimizado para instalação direta no agentes.chat, Codex, Claude Code e Antigravity.
 
-- Total de skills: **76**
+- Total de skills: **69**
 - Cada pasta de skill é autocontida (inclui `SKILL.md` com nome legível, scripts, referências, perfis e assets).
 
 ## Skills incluídas
 
-- **branch-pr-distribuicao** (codigo/engenheiro-de-software): `codigo/engenheiro-de-software/branch-pr-distribuicao`
 - **branch-pr** (codigo/engenheiro-de-software): `codigo/engenheiro-de-software/branch-pr`
-- **chained-pr-distribuicao** (codigo/engenheiro-de-software): `codigo/engenheiro-de-software/chained-pr-distribuicao`
 - **chained-pr** (codigo/engenheiro-de-software): `codigo/engenheiro-de-software/chained-pr`
-- **cognitive-doc-design-distribuicao** (codigo/engenheiro-de-software): `codigo/engenheiro-de-software/cognitive-doc-design-distribuicao`
 - **cognitive-doc-design** (codigo/engenheiro-de-software): `codigo/engenheiro-de-software/cognitive-doc-design`
-- **comment-writer-distribuicao** (codigo/engenheiro-de-software): `codigo/engenheiro-de-software/comment-writer-distribuicao`
 - **comment-writer** (codigo/engenheiro-de-software): `codigo/engenheiro-de-software/comment-writer`
-- **gentle-ai-bench-distribuicao** (codigo/engenheiro-de-software): `codigo/engenheiro-de-software/gentle-ai-bench-distribuicao`
 - **gentle-ai-bench** (codigo/engenheiro-de-software): `codigo/engenheiro-de-software/gentle-ai-bench`
 - **gentle-ai-collab-perfect** (codigo/engenheiro-de-software): `codigo/engenheiro-de-software/gentle-ai-collab-perfect`
 - **go-testing** (codigo/engenheiro-de-software): `codigo/engenheiro-de-software/go-testing`
@@ -24,7 +19,6 @@ Pacote público de skills do Oracle otimizado para instalação direta no agente
 - **issue-root-resolution** (codigo/engenheiro-de-software): `codigo/engenheiro-de-software/issue-root-resolution`
 - **judgment-day** (codigo/engenheiro-de-software): `codigo/engenheiro-de-software/judgment-day`
 - **rdd-advisory-transport** (codigo/engenheiro-de-software): `codigo/engenheiro-de-software/rdd-advisory-transport`
-- **rdd-defect-workflow-distribuicao** (codigo/engenheiro-de-software): `codigo/engenheiro-de-software/rdd-defect-workflow-distribuicao`
 - **rdd-defect-workflow** (codigo/engenheiro-de-software): `codigo/engenheiro-de-software/rdd-defect-workflow`
 - **sdd-apply** (codigo/engenheiro-de-software): `codigo/engenheiro-de-software/sdd-apply`
 - **sdd-archive** (codigo/engenheiro-de-software): `codigo/engenheiro-de-software/sdd-archive`
@@ -40,9 +34,7 @@ Pacote público de skills do Oracle otimizado para instalação direta no agente
 - **skill-creator** (codigo/engenheiro-de-software): `codigo/engenheiro-de-software/skill-creator`
 - **skill-improver** (codigo/engenheiro-de-software): `codigo/engenheiro-de-software/skill-improver`
 - **skill-registry** (codigo/engenheiro-de-software): `codigo/engenheiro-de-software/skill-registry`
-- **systemic-issue-triage-distribuicao** (codigo/engenheiro-de-software): `codigo/engenheiro-de-software/systemic-issue-triage-distribuicao`
 - **systemic-issue-triage** (codigo/engenheiro-de-software): `codigo/engenheiro-de-software/systemic-issue-triage`
-- **work-unit-commits-distribuicao** (codigo/engenheiro-de-software): `codigo/engenheiro-de-software/work-unit-commits-distribuicao`
 - **work-unit-commits** (codigo/engenheiro-de-software): `codigo/engenheiro-de-software/work-unit-commits`
 - **brandkit** (codigo/frontend): `codigo/frontend/brandkit`
 - **brutalist-skill** (codigo/frontend): `codigo/frontend/brutalist-skill`
@@ -54,6 +46,7 @@ Pacote público de skills do Oracle otimizado para instalação direta no agente
 - **minimalist-skill** (codigo/frontend): `codigo/frontend/minimalist-skill`
 - **output-skill** (codigo/frontend): `codigo/frontend/output-skill`
 - **redesign-skill** (codigo/frontend): `codigo/frontend/redesign-skill`
+- **richard-design** (codigo/frontend): `codigo/frontend/richard-design`
 - **soft-skill** (codigo/frontend): `codigo/frontend/soft-skill`
 - **stitch-skill** (codigo/frontend): `codigo/frontend/stitch-skill`
 - **taste-skill-v1** (codigo/frontend): `codigo/frontend/taste-skill-v1`
@@ -66,7 +59,7 @@ Pacote público de skills do Oracle otimizado para instalação direta no agente
 - **to-spec** (codigo/matt-pocock): `codigo/matt-pocock/02-main-flow/to-spec`
 - **to-tickets** (codigo/matt-pocock): `codigo/matt-pocock/02-main-flow/to-tickets`
 - **prototype** (codigo/matt-pocock): `codigo/matt-pocock/03-shaping/prototype`
-- **research** (codigo/matt-pocock): `codigo/matt-pocock/03-shaping/research`
+- **research-codigo** (codigo/matt-pocock): `codigo/matt-pocock/03-shaping/research`
 - **wayfinder** (codigo/matt-pocock): `codigo/matt-pocock/03-shaping/wayfinder`
 - **diagnosing-bugs** (codigo/matt-pocock): `codigo/matt-pocock/04-upkeep/diagnosing-bugs`
 - **improve-codebase-architecture** (codigo/matt-pocock): `codigo/matt-pocock/04-upkeep/improve-codebase-architecture`

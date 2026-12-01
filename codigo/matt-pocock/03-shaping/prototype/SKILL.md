@@ -7,8 +7,6 @@ metadata:
   oracle_display_name: "Prototype"
 ---
 
-<!-- Modified for Oracle distribution: skill name adapted for host discovery; upstream notices retained. -->
-
 # Prototype
 
 A prototype is **throwaway code that answers a question**. The question decides the shape.

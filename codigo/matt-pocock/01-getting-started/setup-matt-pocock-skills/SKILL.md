@@ -7,8 +7,6 @@ metadata:
   oracle_display_name: "Setup Matt Pocock Skills"
 ---
 
-<!-- Modified for Oracle distribution: skill name adapted for host discovery; upstream notices retained. -->
-
 # Setup Matt Pocock's Skills
 
 Scaffold the per-repo configuration that the engineering skills assume:
